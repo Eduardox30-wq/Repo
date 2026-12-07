@@ -27,3 +27,7 @@ public class SiteInspectionProcessedEventHandler(
         });
     }
 }
+
+public interface INotificationHandler<T>
+{
+}

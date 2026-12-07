@@ -1,0 +1,57 @@
+﻿@HostAddress = https://localhost:7001
+
+###
+GET {{HostAddress}}/api/v1/projects
+Accept: application/json
+
+###
+POST {{HostAddress}}/api/v1/site-inspections
+Content-Type: application/json
+Accept-Language: en-US
+
+{
+  "projectId": 1,
+  "inspectorCode": "INSP-NY-09",
+  "safetyScore": 95.50,
+  "inspectionStatus": "PASSED",
+  "inspectedAt": "2026-12-07 10:30:00"
+}
+
+###
+POST {{HostAddress}}/api/v1/site-inspections
+Content-Type: application/json
+Accept-Language: es-PE
+
+{
+  "projectId": 1,
+  "inspectorCode": "INSP-NY-10",
+  "safetyScore": 80.00,
+  "inspectionStatus": "PENDING",
+  "inspectedAt": "2026-12-07 11:00:00"
+}
+
+###
+POST {{HostAddress}}/api/v1/site-inspections
+Content-Type: application/json
+Accept-Language: es-PE
+
+{
+  "projectId": 1,
+  "inspectorCode": "INSP-NY-11",
+  "safetyScore": 90.00,
+  "inspectionStatus": "FAILED",
+  "inspectedAt": "2029-01-01 12:00:00"
+}
+
+###
+POST {{HostAddress}}/api/v1/site-inspections
+Content-Type: application/json
+Accept-Language: en
+
+{
+  "projectId": 1,
+  "inspectorCode": "INSP-NY-12",
+  "safetyScore": 88.00,
+  "inspectionStatus": "PASSED",
+  "inspectedAt": "2026/12/07 10:30:00"
+}
